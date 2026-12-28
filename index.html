@@ -32,6 +32,7 @@
         <a href="#education">Education</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#ideas">Ideas</a>
         <a href="#contact">Contact</a>
         <a class="nav-resume" href="#contact">Let's talk</a>
       </div>
@@ -266,11 +267,53 @@
       </div>
     </section>
 
+    <section class="section idea-section" id="ideas">
+      <div class="container">
+        <div class="idea-panel reveal">
+          <div class="idea-copy">
+            <p class="eyebrow">07 / Idea Panel</p>
+            <h2>Have an idea?<br><span>Let’s build it.</span></h2>
+            <p>Share a project, collaboration, or learning opportunity. I would love to hear what you are imagining.</p>
+            <div class="idea-highlights" aria-label="Idea categories">
+              <span><i>01</i> New website</span>
+              <span><i>02</i> Collaboration</span>
+              <span><i>03</i> Learning project</span>
+            </div>
+          </div>
+
+          <form class="idea-form" id="ideaForm">
+            <div class="form-grid">
+              <label>
+                <span>Your name</span>
+                <input type="text" name="name" placeholder="Enter your name" required>
+              </label>
+              <label>
+                <span>Idea category</span>
+                <select name="category" required>
+                  <option value="" selected disabled>Select a category</option>
+                  <option>New website</option>
+                  <option>Collaboration</option>
+                  <option>Learning project</option>
+                  <option>Other</option>
+                </select>
+              </label>
+            </div>
+            <label>
+              <span>Your idea</span>
+              <textarea name="idea" rows="5" placeholder="Tell me about your idea..." required></textarea>
+            </label>
+            <button class="button button-primary idea-submit" type="submit">Send Idea <span aria-hidden="true">↗</span></button>
+            <p class="idea-status" id="ideaStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
     <section class="section contact-section" id="contact">
       <div class="container">
         <div class="contact-card reveal">
           <div class="contact-copy">
-            <p class="eyebrow">07 / Contact</p>
+            <p class="eyebrow">08 / Contact</p>
             <h2>Let's build<br><span>something great.</span></h2>
             <p>My goal is to become a skilled frontend developer, improve my programming knowledge, and build meaningful digital experiences.</p>
           </div>
