@@ -437,6 +437,48 @@ a { color: inherit; text-decoration: none; }
 .interest-list span:last-child { border-bottom: 1px solid var(--line); }
 .interest-list i { width: 48px; color: #59677d; font-family: monospace; font-size: 10px; font-style: normal; }
 
+.idea-section { padding-top: 70px; }
+.idea-panel {
+  display: grid;
+  grid-template-columns: 0.82fr 1.18fr;
+  gap: 54px;
+  padding: 54px;
+  border: 1px solid rgba(151, 170, 204, 0.16);
+  border-radius: 18px;
+  background:
+    radial-gradient(circle at 5% 20%, rgba(102, 217, 237, 0.09), transparent 20rem),
+    linear-gradient(145deg, rgba(17, 26, 43, 0.92), rgba(10, 16, 29, 0.92));
+}
+.idea-copy h2 { margin: 0 0 20px; font-family: "Manrope", sans-serif; font-size: clamp(38px, 5vw, 56px); line-height: 1.04; letter-spacing: -0.055em; }
+.idea-copy h2 span { color: #7b92c4; }
+.idea-copy > p:not(.eyebrow) { max-width: 430px; margin: 0; color: #98a5b8; line-height: 1.75; }
+.idea-highlights { display: flex; flex-direction: column; margin-top: 28px; }
+.idea-highlights span { display: flex; align-items: center; min-height: 42px; border-top: 1px solid var(--line); color: #bac4d3; font-size: 13px; }
+.idea-highlights span:last-child { border-bottom: 1px solid var(--line); }
+.idea-highlights i { width: 42px; color: #5d6c83; font-family: monospace; font-size: 10px; font-style: normal; }
+.idea-form { align-self: center; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.idea-form label { display: block; margin-bottom: 14px; }
+.idea-form label > span { display: block; margin-bottom: 8px; color: #aab6c8; font-size: 12px; font-weight: 700; }
+.idea-form input, .idea-form select, .idea-form textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  outline: none;
+  background: rgba(7, 12, 22, 0.62);
+  color: var(--text);
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  transition: 0.25s ease;
+}
+.idea-form input, .idea-form select { height: 48px; padding: 0 14px; }
+.idea-form textarea { resize: vertical; min-height: 126px; padding: 14px; }
+.idea-form input:focus, .idea-form select:focus, .idea-form textarea:focus { border-color: rgba(102, 217, 237, 0.45); box-shadow: 0 0 0 3px rgba(102, 217, 237, 0.06); }
+.idea-form input::placeholder, .idea-form textarea::placeholder { color: #626f84; }
+.idea-form select option { background: var(--surface-solid); }
+.idea-submit { border: 0; cursor: pointer; }
+.idea-status { min-height: 20px; margin: 12px 0 0; color: #77cdb7; font-size: 13px; }
+
 .contact-section { padding-top: 80px; }
 .contact-card {
   display: grid;
@@ -517,7 +559,7 @@ a { color: inherit; text-decoration: none; }
   .section { padding: 75px 0; }
   .section-heading { margin-bottom: 30px; }
   .section-heading h2 { font-size: 40px; }
-  .about-grid, .education-card, .qualities-grid, .contact-card { grid-template-columns: 1fr; }
+  .about-grid, .education-card, .qualities-grid, .idea-panel, .contact-card { grid-template-columns: 1fr; }
   .about-card { padding: 28px; }
   .education-card { grid-template-columns: 100px 1fr; }
   .education-year { padding: 24px 18px; }
@@ -530,6 +572,9 @@ a { color: inherit; text-decoration: none; }
   .project-card:last-child { grid-column: auto; width: 100%; }
   .project-preview { height: 220px; }
   .quality-panel { min-height: auto; }
+  .idea-section { padding-top: 40px; }
+  .idea-panel { gap: 28px; padding: 34px 28px; }
+  .form-grid { grid-template-columns: 1fr; gap: 0; }
   .contact-card { gap: 30px; padding: 34px 28px; }
   .footer-inner { height: 120px; flex-wrap: wrap; gap: 10px; }
   .footer-inner p { order: 3; width: 100%; }

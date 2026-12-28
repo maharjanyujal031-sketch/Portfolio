@@ -37,3 +37,29 @@ const revealObserver = new IntersectionObserver((entries, observer) => {
 });
 
 revealItems.forEach((item) => revealObserver.observe(item));
+
+const ideaForm = document.querySelector("#ideaForm");
+const ideaStatus = document.querySelector("#ideaStatus");
+
+ideaForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  const formData = new FormData(ideaForm);
+  const idea = {
+    name: formData.get("name").trim(),
+    category: formData.get("category"),
+    idea: formData.get("idea").trim(),
+    submittedAt: new Date().toISOString()
+  };
+
+  try {
+    const savedIdeas = JSON.parse(localStorage.getItem("portfolioIdeas") || "[]");
+    savedIdeas.push(idea);
+    localStorage.setItem("portfolioIdeas", JSON.stringify(savedIdeas));
+    ideaStatus.textContent = `Thanks, ${idea.name}! Your idea has been saved.`;
+    ideaForm.reset();
+  } catch (error) {
+    console.error("Could not save the portfolio idea:", error);
+    ideaStatus.textContent = "Your browser could not save this idea. Please try again.";
+  }
+});
